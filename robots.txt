@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elkhateeb103-pixel.github.io/indexing-test/sitemap.xml
